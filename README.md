@@ -27,17 +27,16 @@ class Pradeep:
 
 ```yaml
 transformation:
-  semantic_layer:  dbt Core | dbt Cloud
+  semantic_layer:  dbt Core 
   warehouses:      Snowflake | AWS Redshift | PostgreSQL
-  orchestration:   Apache Airflow | AWS Glue
 
 analytics:
   languages:       SQL (advanced) | Python (Pandas · NumPy)
-  visualization:   Tableau | Power BI
+  visualization:   Tableau | Metabase
   crm_sources:     HubSpot | Chargebee | Custify
 
 cloud_infra:
-  aws:             S3 | Redshift | Glue | Lambda
+  aws:            Aws  S3 | Redshift | Glue | Lambda
 
 methodology:
   modeling:        Kimball Dimensional · Star Schema · SCD Types
